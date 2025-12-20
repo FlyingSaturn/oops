@@ -80,3 +80,12 @@ int main() {
 
     return 0;
 }
+/*
+A: 10 + 5i
+B: 2 + 3i
+C: 1 + 2i
+D: 30 + 2i
+
+--- Testing Operators ---
+Result of a-b*c+d: 44 + 0i
+*/

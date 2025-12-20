@@ -5,8 +5,8 @@ project(untitled LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# add_executable(untitled queue.cpp)
-add_executable(untitled employee.cpp)
+add_executable(untitled frequency.cpp)
+# add_executable(untitled complex.cpp)
 
 include(GNUInstallDirs)
 install(TARGETS untitled
